@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-14
+
 ### Added
 
 - Opt-in input `derive_from_frontmatter` (default `false`): resolves `${DOC_TITLE:path|Fallback}` and `${DOC_PURPOSE:path|Fallback}` template placeholders from the leading YAML frontmatter (`title:`, `purpose:`) of the named file via the new `scripts/derive-frontmatter.sh` (bash and awk, no yq), before `envsubst`. A missing or unreadable file, a path with a symlink along it, a missing frontmatter block or key, or a block-scalar value uses the fallback; `validate_links` also checks the `DOC_*` paths. With the flag off, output is unchanged. Includes bats behavior tests and golden-output fixtures under `tests/fixtures/frontmatter/` (#6)
