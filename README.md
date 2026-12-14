@@ -1,6 +1,6 @@
 # gha-llms-txt-action
 
-![Version](https://img.shields.io/badge/version-0.1.0-8A2BE2)
+![Version](https://img.shields.io/badge/version-0.2.0-8A2BE2)
 ![License](https://img.shields.io/badge/license-Apache--2.0-blue)
 ![Test Action](https://github.com/qte77/gha-llms-txt-action/actions/workflows/test-action.yaml/badge.svg)
 ![CodeFactor](https://www.codefactor.io/repository/github/qte77/gha-llms-txt-action/badge)
