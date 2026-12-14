@@ -53,7 +53,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - uses: qte77/gha-llms-txt-action@v0.1.0
+      - uses: qte77/gha-llms-txt-action@v0.2.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
 ```

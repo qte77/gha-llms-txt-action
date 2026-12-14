@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Fixed
+
+- README usage example pins `@v0.2.0` (it still said `@v0.1.0`); the bump config now updates that line at each release.
+
 ## [0.2.0] - 2026-12-14
 
 ### Added

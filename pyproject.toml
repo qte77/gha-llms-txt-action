@@ -28,6 +28,11 @@ search = "version-{current_version}-8A2BE2"
 replace = "version-{new_version}-8A2BE2"
 
 [[tool.bumpversion.files]]
+filename = "README.md"
+search = "qte77/gha-llms-txt-action@v{current_version}"
+replace = "qte77/gha-llms-txt-action@v{new_version}"
+
+[[tool.bumpversion.files]]
 filename = "CHANGELOG.md"
 search = "[Unreleased]"
 replace = "[Unreleased]\n\n## [{new_version}] - {now:%Y-%m-%d}"
