@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- Dependabot opens version updates once a month, one PR per ecosystem, major versions included
+- `bats.yaml` and `codeql.yaml` run on pull requests and on pushes to `main`, no longer on pushes to other branches
+
 ### Fixed
 
 - README usage example pins `@v0.2.0` (it still said `@v0.1.0`); the bump config now updates that line at each release.
